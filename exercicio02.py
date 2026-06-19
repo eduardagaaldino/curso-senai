@@ -1,0 +1,17 @@
+print("\n--------------------------------")
+nome = input("digite seu nome: ")
+turma = input("digite sua turma: ")
+materia = input("digite a materia: ")
+professor = input("digite o nome do professor: ")
+n1 = int(input("digite sua primeira nota: "))
+n2 = int(input("digite sua segunda nota: "))
+n3 = int(input("digite sua terceira nota: "))
+media = (n1 + n2 +n3)/3
+
+print("--------------------------------")
+print("nome; ",nome)
+print("turma: ",turma)
+print("materia: ",materia)
+print("professor: ",professor)
+print("media: ",media)
+print("--------------------------------")
