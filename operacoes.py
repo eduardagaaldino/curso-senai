@@ -7,7 +7,6 @@
 # raiz_quadrada = 25 ** 0.5
 
 #desafio
-
 opcao = 0
 while opcao != 7:
     print("=====escolha uma das operacoes a baixo=====")
